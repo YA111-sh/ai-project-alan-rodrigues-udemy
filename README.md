@@ -1,0 +1,1 @@
+# ai-project-alan-rodrigues-udemy
